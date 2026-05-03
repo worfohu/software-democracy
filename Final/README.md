@@ -1,6 +1,7 @@
 ---
 dg-publish: true
 dg-home: true
+title: La Démocratie Numérique
 ---
 En quelques siècles, l'imprimerie a transformé l'organisation politique de l'humanité. Internet et l'intelligence artificielle s'apprêtent à provoquer un bouleversement de même ampleur, mais en quelques décennies seulement, peut-être même plus vite.
 
