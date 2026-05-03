@@ -1,0 +1,46 @@
+# Travail interne, brouillons, outils
+Original/
+worfohu-fr/
+Universal Declaration of Human Rights/
+INDEX-Original.md
+INDEX-worfohu-fr.md
+PROMPT-ANNEXES.md
+PROMPT-REPRISE.md
+Réponses.md
+PLAN.md
+DECISIONS.md
+
+# Obsidian
+.obsidian/
+
+# Claude Code (local, ne jamais commiter)
+.claude/
+.codex
+CLAUDE.md
+
+# Astro / Node
+node_modules/
+dist/
+.astro/
+.vite/
+.cache/
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# OS et éditeurs
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+.idea/
+.vscode/
+
+# Variables d'environnement
+.env
+.env.local
+.env.*.local

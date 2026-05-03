@@ -1,0 +1,23 @@
+{
+  "name": "@example/starlight-basics",
+  "type": "module",
+  "version": "0.0.1",
+  "private": true,
+  "scripts": {
+    "dev": "astro dev",
+    "start": "astro dev",
+    "build": "astro build",
+    "preview": "astro preview",
+    "astro": "astro"
+  },
+  "dependencies": {
+    "@astrojs/starlight": "^0.38.4",
+    "@types/mdast": "^4.0.4",
+    "astro": "^6.1.9",
+    "gray-matter": "^4.0.3",
+    "remark-wiki-link-plus": "^1.1.1",
+    "sharp": "^0.34.5",
+    "unified": "^11.0.5",
+    "unist-util-visit": "^5.1.0"
+  }
+}
