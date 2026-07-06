@@ -2,7 +2,7 @@
 dg-publish: true
 dg-home: false
 ---
-Ce texte est en premier lieu un effort personnel de mise en forme d'idées que je porte depuis longtemps. Écrire oblige à penser, à structurer, à traiter les idées une par une tout en les connectant les unes aux autres grace à Obsidian. Et c'est encore plus intéressant maintenant qu'on peut "brainstormer" les idées avec l'IA !
+Ce texte est en premier lieu un effort personnel de mise en forme d'idées que je porte depuis longtemps. Écrire oblige à penser, à structurer, à traiter les idées une par une tout en les connectant les unes aux autres grâce à Obsidian. Et c'est encore plus intéressant maintenant qu'on peut "brainstormer" les idées avec l'IA !
 
 J'espère que cette mise en forme permet de faire émerger les contours d'une proposition qui me semble puissante et réaliste : une forme de gouvernement démocratique et participatif, protégée des abus de pouvoir et de la corruption, où les Hommes choisissent ensemble leur avenir.
 
@@ -12,7 +12,7 @@ Derrière chaque ligne du texte se cachent des projets concrets à lancer. Certa
 
 ### Les textes fondateurs
 
-La [[A. Déclaration Universelle des Droits de l'Homme|Déclaration Universelle des Droits de l'Homme]] version Démocratie Numérique est publiée dans sa forme stabilisée. Il reste de gros chantiers : 
+La [[A. Déclaration Universelle des Droits de l'Homme|Déclaration Universelle des Droits de l'Homme]] version Démocratie Numérique est publiée dans une première version complète, ouverte aux retours du public avant stabilisation. Il reste de gros chantiers : 
 - La rédaction d'une première version de la Constitution Universelle, qui organise la coopération entre nations DN.
 - La rédaction de modèles de Constitutions Nationales, prêts à être adaptés par les peuples qui le souhaitent.
 - La rédaction de textes à échelle locale ou transnationale, prêts à être adaptés par des communautés de taille et de structures diverses.
@@ -24,7 +24,7 @@ La [[A. Déclaration Universelle des Droits de l'Homme|Déclaration Universelle 
 
 ### Le système politique
 
-- Le développement de la plateforme de votation, sécurisée par la blockchain, où les Citoyens reçoivent leurs jetons de vote, expriment leur choix sans révéler leur identité, et où les lois sont enregistrées de manière incorruptible.
+- Le développement de la plateforme de votation, sécurisée par la blockchain, où les Citoyens reçoivent leurs jetons de vote, expriment leur choix sans révéler leur identité, et où les lois sont enregistrées de manière publiquement vérifiable.
 - L'émergence d'espaces de débat publics autour des propositions et des votations en cours, qui distinguent clairement les contributions humaines de celles produites par des IA.
 
 ### Le système économique
@@ -38,7 +38,7 @@ Derrière chaque ligne se cache un projet plus ou moins important, comportant se
 
 Cela ne peut pas être un travail personnel. Le texte, qui vise avant tout à partager une idée, est aussi publié comme un appel aux intéressés prêts à contribuer à la concrétisation du projet : développeurs, juristes, économistes, enseignants, communicants, et tout Citoyen qui souhaite y prendre part.
 
-Une Fondation pourra porter le projet le moment venu, lorsque le projet aura suffisamment de traction. Sa mission sera bornée et transitoire : maintenance des applications, hébergement de l'autorité d'identité racine, animation des premiers votes constituants. Son succès se mesurera à sa capacité à s'effacer !
+Une Fondation portera le projet le moment venu, lorsqu'il aura suffisamment de traction. Sa mission sera bornée et transitoire : maintenance des applications, hébergement de l'autorité d'identité racine, animation des premiers votes constituants. Son succès se mesurera à sa capacité à s'effacer !
 
 Pour prendre contact : X [@worfohu](https://x.com/worfohu), ou par mail à *software-democracy at pm.me*.
 
