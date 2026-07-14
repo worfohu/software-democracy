@@ -4,12 +4,12 @@ dg-home: false
 ---
 > [!abstract] En bref
 > - La Démocratie Numérique est une proposition complète de société pour le siècle qui s'ouvre. Les Citoyens y exercent réellement le pouvoir politique, à l'aide d'applications open source qui forment le logiciel d'une société moderne.
-> - Démocratie hybride : représentation par tirage au sort pour le quotidien, vote direct pour les décisions importantes. Le Référendum d'Initiative Citoyenne, inscrit dans le Code, donne aux Citoyens un contre-pouvoir permanent.
+> - Démocratie hybride : des représentants tirés au sort traitent le quotidien et soumettent directement aux Citoyens les décisions importantes. Leurs autres actes normatifs entrent en période probatoire et les Citoyens reprennent la main par recours ou RIC. Le vote direct leur donne toujours le dernier mot.
 > - Économie au service des Citoyens : monnaie programmable sous contrôle citoyen, revenu universel indexé sur la productivité, fiscalité automatique, Fonds Souverain qui fait de chaque Résident un actionnaire du capital productif.
 > - Coopération internationale par trois textes fondateurs (DUDH, Constitution Universelle, Constitution Nationale), sans uniformisation des cultures. Citoyenneté mondiale, RIC international, espace en bien commun.
 > - Transition pacifique, parallèle au système existant, progressive. Trois portes d'entrée : municipale, nationale, transnationale.
 
-La Démocratie Numérique est une proposition de société pour le siècle qui s'ouvre. Elle confie le pouvoir politique aux Citoyens, à l'aide d'applications open source qui forment le logiciel d'une société moderne : identité numérique, vote, monnaie programmable, intelligence artificielle. Ce n'est ni un manifeste, ni une utopie : c'est une spécification fonctionnelle, suffisamment précise pour qu'on puisse en bâtir les outils. La technologie rouvre la voie à une vraie démocratie, à l'échelle d'une nation comme à l'échelle du monde.
+La Démocratie Numérique est une proposition de société pour le siècle qui s'ouvre. Elle confie le pouvoir politique aux Citoyens, à l'aide d'applications open source qui forment le logiciel d'une société moderne : identité numérique, vote, monnaie programmable, intelligence artificielle. Elle forme une spécification fonctionnelle, suffisamment précise pour qu'on puisse en bâtir les outils. La technologie rouvre la voie à une vraie démocratie, à l'échelle d'une nation comme à l'échelle du monde.
 
 ## Pourquoi maintenant
 
@@ -21,9 +21,17 @@ Or tout dépend de qui les contrôle. Concentrées, ces technologies concentrent
 
 Le Citoyen est souverain. Il vote les lois, peut être tiré au sort pour représenter ses pairs, peut déclencher un référendum à tout moment. Ce pouvoir s'acquiert : la citoyenneté est conditionnée à un examen de compétence, accessible à tous, gratuit, passable autant de fois que nécessaire. Une exigence assumée, qui fait de chaque Citoyen un acteur conscient du système qu'il gouverne. Ceux qui ne souhaitent pas s'engager politiquement vivent comme Résidents : identité numérique officielle, droits économiques complets, sans les droits politiques.
 
-Le modèle est hybride. Au quotidien, des représentants tirés au sort parmi les Citoyens volontaires préparent et votent les lois. Sur les sujets importants, les Citoyens votent directement. À tout moment, le Référendum d'Initiative Citoyenne leur permet de reprendre la main, sous quatre formes : législative, abrogatoire, constitutionnelle, révocatoire. Le RIC est inscrit dans le Code des applications : toute tentative de neutralisation est visible, contestable et réversible. C'est une propriété du système, pas une promesse politique.
+Le modèle est hybride. Au quotidien, des représentants tirés au sort parmi les Citoyens volontaires préparent et votent les actes normatifs. Ils soumettent directement aux Citoyens les décisions dont l'importance appelle une légitimité directe. Lorsqu'ils adoptent eux-mêmes un acte normatif, celui-ci entre en période probatoire. Un recours qui atteint son seuil déclenche le vote direct : les Citoyens confirment l'acte, l'abrogent pour l'avenir ou le renvoient à l'étude.
 
-La technologie sert ce dispositif. La blockchain sécurise le vote et la monnaie. L'identité numérique ouvre à chacun l'exercice de ses droits sans concéder la vie privée, protégée par la cryptographie, le pseudonymat et l'anonymat. L'intelligence artificielle assiste les Citoyens à toutes les étapes : explication des dossiers en langage clair, synthèse des arguments, traduction simultanée, accessibilité pour ceux qui ne maîtrisent pas la langue dominante ou rencontrent des difficultés de lecture. Pour la première fois, chaque Citoyen dispose d'un accès égal à l'information nécessaire pour gouverner.
+À tout moment, le Référendum d'Initiative Citoyenne permet également aux Citoyens de reprendre la main, sous quatre formes : législative, abrogatoire, constitutionnelle, révocatoire. Le RIC est inscrit dans le Code des applications : toute tentative de neutralisation est visible, contestable et réversible.
+
+La technologie sert ce dispositif. La blockchain publique ancre l'historique de chaque scrutin dans un registre partagé et vérifiable. Elle rend les réécritures rétroactives détectables et complète les garanties apportées par le secret du vote, le contrôle indépendant et les recours. Elle porte également la monnaie programmable.
+
+Des modèles plus simples peuvent être utilisés au démarrage avant le déploiement de cette architecture cible.
+
+L'identité numérique donne à chacun le contrôle de ses justificatifs et de leur usage. Elle permet d'utiliser des pseudonymes distincts selon les contextes. Les données qui peuvent encore être rattachées à une personne conservent leur caractère personnel.
+
+L'intelligence artificielle assiste les Citoyens à toutes les étapes : explication des dossiers en langage clair, synthèse des arguments, traduction simultanée, accessibilité pour ceux qui ne maîtrisent pas la langue dominante ou rencontrent des difficultés de lecture. Pour la première fois, chaque Citoyen dispose d'un accès égal à l'information nécessaire pour gouverner.
 
 ## Les institutions
 
